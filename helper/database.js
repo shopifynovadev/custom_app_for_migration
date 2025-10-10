@@ -16,6 +16,6 @@ export const disconnectMongoDB = async () => {
       await mongoose.connection.close();
       console.log("MongoDB Disconnected!");
     } catch (error) {
-      console.error("MongoDB Disconnected!");
+      console.error(`Error:${error.message}`);
     }
   };
