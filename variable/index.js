@@ -4,5 +4,6 @@ config();
 export default {
     port: process.env.PORT,
     base_url: process.env.BASE_URL,
+    database_url: process.env.DATABASE_URL,
 
 }
